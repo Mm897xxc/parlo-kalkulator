@@ -536,6 +536,27 @@ if ($ekp_enabled) {
         $ekp_faq_html .= '<h3>' . esc_html($ekp_qa[0]) . '</h3><p>' . esc_html($ekp_qa[1]) . '</p>';
     }
 
+    /* --- Jednostavni način ('lean' u $EKP_SETTINGS) ---
+       Ostaju samo kuponi i FAQ iz admina + kratki popis uvjeta (iznos, minimalna narudžba, carina) ispod kupona.
+       Bez oznaka "provjereno", brojača, tablice kupona, uputa, kategorija, savjeta urednika,
+       popisa drugih država, dodatnih FAQ pitanja i JSON-LD-a. */
+    if (!empty($ekp_settings['lean'])) {
+        foreach (array_keys($ekp_repl) as $ekp_k) {
+            $ekp_repl[$ekp_k] = '';
+        }
+        $ekp_top      = '';
+        $ekp_faq_html = '';
+        $ekp_bottom   = '';
+        if ($ekp_facts) {
+            $ekp_bottom = '<div class="ekp-panel" id="ekp-facts"><ul class="ekp-steps">';
+            foreach ($ekp_facts as $ekp_label => $ekp_value) {
+                $ekp_bottom .= '<li><strong>' . esc_html($ekp_label) . ':</strong> ' . esc_html($ekp_value) . '</li>';
+            }
+            $ekp_bottom .= '</ul></div>';
+        }
+        $ekp_faq_all = [];
+    }
+
     /* --- Ubacivanje u sadržaj --- */
     $ekp_repl['<!--EKP_TOP-->']        = $ekp_top;
     $ekp_repl['<!--EKP_BEFORE_FAQ-->'] = $ekp_bottom;
@@ -578,6 +599,9 @@ if ($ekp_enabled) {
     }
     $ekp_graph[] = ['@type' => 'HowTo', '@id' => $ekp_permalink . '#howto', 'name' => $t['howto_title'], 'inLanguage' => $current['seo_code'], 'step' => $ekp_steps];
     $ekp_schema  = ['@context' => 'https://schema.org', '@graph' => $ekp_graph];
+    if (!empty($ekp_settings['lean'])) {
+        $ekp_schema = null;
+    }
 }
 
 ?>
