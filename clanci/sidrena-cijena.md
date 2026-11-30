@@ -1,10 +1,10 @@
 <!--
-Meta title: Sidrena (bazna) cijena: što znači i kako provjeriti je li popust stvaran
-Meta description: Što je sidrena cijena, od kojeg datuma se računa, zašto je ponekad ista kao današnja i kako je iskoristiti da vidite je li akcija stvarna. Kratko i s primjerima.
+Meta title: Sidrena (bazna) cijena: što znači i kako prepoznati lažni popust
+Meta description: Što znači sidrena cijena uz cijenu proizvoda, od kojeg je datuma i kako po njoj u par sekundi vidite je li akcija stvarna ili lažna. Kratko i s primjerom.
 Autor: (upiši ime i prezime)
 -->
 
-# Sidrena cijena: što znači i kako provjeriti je li popust stvaran
+# Sidrena cijena: što znači i kako prepoznati lažni popust
 
 Ako ste zadnjih mjeseci kupovali u trgovini ili na webshopu, vjerojatno ste uz cijenu primijetili još jedan broj. Do studenoga se zvao **sidrena cijena**, a od 17. studenoga 2026. službeno se zove **bazna cijena**. Riječ je o istoj stvari.
 
@@ -39,19 +39,17 @@ Obrnuti slučaj također se događa. Ako je bazna cijena niža od „snižene“
 
 ## Gdje sve mora pisati?
 
-Na polici, na webshopu uz cijenu proizvoda, a u letcima i TV oglasima kad se prikazuje cijena. Na društvenim mrežama i u online oglasima nije obavezna.
+Na polici, na webshopu uz cijenu proizvoda, a u letcima i TV oglasima kad se prikazuje cijena. Na Facebooku, Instagramu i u online oglasima ne mora pisati, pa tamo budite oprezniji.
 
-Postoje iznimke: cijene samo za određene kupce (npr. popust za umirovljenike ili za plaćanje određenom karticom), automati, usluge s dinamičnim cijenama i ponude koje se rade posebno za jednog kupca. Nadzor provodi Državni inspektorat. Ako mislite da trgovac ne poštuje pravila, možete ga prijaviti tamo.
+Nema je ni kod popusta samo za neke kupce, na primjer za umirovljenike ili za plaćanje određenom karticom. Ako u trgovini ili na webshopu bazna cijena uopće ne piše, a trebala bi, to možete prijaviti Državnom inspektoratu.
 
-## Cjenici koje trgovci moraju objaviti
+## Kako najlakše provjeriti
 
-Manje poznat dio pravila: svaki trgovac koji ima web stranicu mora na njoj objaviti cijeli cjenik u obliku tablice (CSV ili XML) koju računalo može pročitati. U njoj su naziv proizvoda, šifra, marka, cijena, cijena po jedinici mjere, barkod i bazna cijena. Kad se cijena promijeni, trgovac mora objaviti novi cjenik.
-
-Tim cjenicima se služe usporednici cijena, pa tako i mi na eShopperu. Ovo smo i sami provjerili: krajem studenoga 2026. pregledali smo cjenike 239 hrvatskih webshopova. Većina ih je objavljena uredno, ali kod dosta shopova barkod nije upisan, a kod nekih cjenik uopće ne radi ili je zastario. Zato se usporedba cijena između shopova ponekad ne može napraviti po barkodu, nego po nazivu i modelu proizvoda.
+Ne morate pamtiti cijene. Prije kupnje upišite proizvod na eShopper i vidjet ćete koliko ga koja trgovina trenutno prodaje. Ako je „akcija“ u jednom shopu skuplja od redovne cijene u drugom, odgovor imate za pet sekundi.
 
 ## Je li ovo privremeno?
 
-Nije. Pravilo je u studenome 2026. prešlo iz privremenih odluka Vlade u Zakon o zaštiti potrošača i sada je trajno. Detalji su u Pravilniku o isticanju bazne cijene proizvoda (Narodne novine 132/2026).
+Nije. Od studenoga 2026. pravilo je dio Zakona o zaštiti potrošača i ostaje trajno.
 
 ## Ukratko
 
@@ -59,3 +57,4 @@ Nije. Pravilo je u studenome 2026. prešlo iz privremenih odluka Vlade u Zakon o
 - Hrana, piće, kozmetika i kućanstvo: cijena s 2. 5. 2025. Sve ostalo: cijena s 10. 9. 2026.
 - Ista kao današnja = nije poskupjelo.
 - Kod akcija gledajte baznu cijenu i najnižu cijenu u 30 dana, a ne prekriženu „staru“ cijenu.
+- Prije kupnje usporedite cijenu u drugim trgovinama.
