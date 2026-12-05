@@ -23,6 +23,8 @@ Besplatno, bez registracije.
 Learn more (Saznaj više)
 
 ## Kreative
+- oglasi/meta/eshopper-feed3-1080x1350.png (Feed) – ODABRANA za oglas 1
+- oglasi/meta/eshopper-story3-1080x1920.png (Stories/Reels) – ODABRANA za oglas 1
 - video/eshopper-reel-15s-1080x1920.mp4 (Reels, Stories)
 - oglasi/meta/eshopper-feed2-1080x1350.png (Feed) – nova, jasnija verzija s usporedbom cijena
 - oglasi/meta/eshopper-story2-1080x1920.png (Stories) – nova verzija
