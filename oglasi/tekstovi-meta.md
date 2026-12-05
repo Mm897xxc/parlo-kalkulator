@@ -24,5 +24,7 @@ Learn more (Saznaj više)
 
 ## Kreative
 - video/eshopper-reel-15s-1080x1920.mp4 (Reels, Stories)
-- oglasi/meta/eshopper-feed-1080x1350.png (Feed)
-- oglasi/meta/eshopper-story-1080x1920.png (Stories)
+- oglasi/meta/eshopper-feed2-1080x1350.png (Feed) – nova, jasnija verzija s usporedbom cijena
+- oglasi/meta/eshopper-story2-1080x1920.png (Stories) – nova verzija
+- oglasi/meta/eshopper-feed-1080x1350.png (Feed, stara)
+- oglasi/meta/eshopper-story-1080x1920.png (Stories, stara)
