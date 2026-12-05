@@ -1,0 +1,28 @@
+# Meta oglasi – tekstovi i linkovi
+
+Landing (proizvod iz videa/slike – cijene provjeriti tjedno; ako se promijene, javiti za novu verziju kreative):
+https://eshopper.hr/proizvod/g6932554458126/xiaomi-redmi-buds-8-pro-cloud-white
+
+URL parameters (Ads Manager → Ad → Tracking → URL parameters):
+utm_source=facebook&utm_medium=paid_social&utm_campaign={{campaign.name}}&utm_content={{ad.name}}
+
+## Primary text (3 varijante, Meta ih rotira)
+1. Iste slušalice, 54 € razlike – ovisno o tome gdje kupiš. Prije kupnje upiši proizvod na eShopper i vidi cijene u svim trgovinama na jednom mjestu.
+2. Kupuješ online? Prvo provjeri gdje je najjeftinije. eShopper uspoređuje cijene proizvoda u web trgovinama – besplatno i bez registracije.
+3. Ista stvar, različite cijene. Usporedi ponude u par sekundi i kupi izravno u trgovini s najboljom cijenom.
+
+## Headline
+1. Pronađi najbolju cijenu
+2. Usporedi cijene prije kupnje
+3. Ista stvar. Manja cijena.
+
+## Description
+Besplatno, bez registracije.
+
+## CTA gumb
+Learn more (Saznaj više)
+
+## Kreative
+- video/eshopper-reel-15s-1080x1920.mp4 (Reels, Stories)
+- oglasi/meta/eshopper-feed-1080x1350.png (Feed)
+- oglasi/meta/eshopper-story-1080x1920.png (Stories)
