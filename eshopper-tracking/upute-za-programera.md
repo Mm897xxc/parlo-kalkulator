@@ -2,6 +2,8 @@
 
 Cilj: (1) pristanak na kolačiće pokriva i oglase, (2) Meta pixel se učitava tek nakon pristanka, (3) svaki klik na trgovinu (`/go/...`) šalje se u GA4 i Metu.
 
+**Meta Pixel ID** poslan je zasebno mailom – upisati ga u `META_PIXEL_ID` (ili u env varijablu).
+
 Stanje sada (iz bundlea): GA4 `G-901GJH6QGC`, consent default `analytics_storage: granted`, `ad_*: denied`; `update` mijenja samo `analytics_storage`. Meta pixela nema. Klik na `/go/` ne šalje event.
 
 ## 1. Pristanak
@@ -27,7 +29,7 @@ function eshopperConsent(granted) {
 ## 2. Meta pixel (učitava se samo nakon pristanka)
 
 ```js
-const META_PIXEL_ID = 'UPISATI_ID'; // iz Meta Events Managera
+const META_PIXEL_ID = 'UPISATI_ID'; // Pixel ID poslan mailom (Mislav)
 let metaLoaded = false;
 
 function loadMetaPixel() {
