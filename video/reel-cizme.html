@@ -1,0 +1,128 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,Arial,sans-serif}
+#stage{position:relative;width:1080px;height:1920px;background:#059669;overflow:hidden}
+.abs{position:absolute}
+.glow{left:-300px;top:-300px;width:1700px;height:1700px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.16),rgba(255,255,255,0) 60%)}
+#prod{left:240px;top:330px;width:600px;height:600px;background:#fff;border-radius:56px;box-shadow:0 40px 80px rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center;transform-origin:50% 0}
+#prod img{width:470px;height:470px;object-fit:contain}
+#pname{left:0;right:0;top:965px;text-align:center;color:#d1fae5;font-size:38px;font-weight:600}
+.big{left:0;right:0;text-align:center;color:#fff;font-weight:900;letter-spacing:-2px;line-height:1.05}
+#t1{top:1060px;font-size:104px}
+#t2{top:1190px;font-size:118px}
+#t2 span{background:#0f172a;padding:0 28px;border-radius:24px;display:inline-block}
+#lbl{left:0;right:0;top:700px;text-align:center;color:#fff;font-size:56px;font-weight:800}
+.shop{left:110px;width:860px;height:150px;border-radius:32px;background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:space-between;padding:0 48px;color:#fff}
+.shop .n{font-size:42px;font-weight:600}
+.shop .p{font-size:64px;font-weight:800}
+#s1{top:820px}#s2{top:1000px}#s3{top:1180px}
+.badge{position:absolute;top:-26px;right:40px;background:#0f172a;color:#fff;font-size:30px;font-weight:800;padding:10px 22px;border-radius:14px}
+#save{left:0;right:0;top:1400px;text-align:center;color:#fff;font-size:52px;font-weight:700}
+#save b{display:block;font-size:120px;font-weight:900;letter-spacing:-2px;color:#fff}
+#dark{left:0;top:0;width:1080px;height:1920px;background:#0f172a}
+#q{left:0;right:0;top:560px;text-align:center;color:#fff;font-size:76px;font-weight:900;letter-spacing:-1.5px;line-height:1.1}
+#search{left:90px;width:900px;top:850px;height:140px;background:#fff;border-radius:36px;display:flex;align-items:center;padding:0 44px;gap:28px;font-size:52px;font-weight:600;color:#0f172a}
+#search svg{width:56px;height:56px;flex:none}
+#cur{display:inline-block;width:4px;height:60px;background:#059669;vertical-align:middle;margin-left:4px}
+#res{left:90px;width:900px;top:1030px;background:#fff;border-radius:36px;display:flex;align-items:center;gap:36px;padding:30px 40px;color:#0f172a}
+#res img{width:170px;height:170px;object-fit:contain}
+#res .t{font-size:44px;font-weight:700;line-height:1.2}
+#res .m{margin-top:10px;font-size:36px;color:#64748b;font-weight:600}
+#res .m b{color:#059669;font-size:48px;font-weight:900}
+#end{left:0;top:0;width:1080px;height:1920px;background:#fff}
+#elogo{left:140px;top:640px;width:800px}
+#etxt{left:0;right:0;top:940px;text-align:center;color:#0f172a;font-size:84px;font-weight:900;letter-spacing:-2px;line-height:1.08}
+#ebtn{left:240px;width:600px;top:1210px;height:150px;border-radius:40px;background:#059669;color:#fff;font-size:60px;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:0 24px 50px rgba(5,150,105,.35)}
+</style></head><body>
+<div id="stage">
+  <div class="abs glow" id="glow"></div>
+  <div class="abs" id="prod"><img src="cizme-dr-martens.jpg" alt=""></div>
+  <div class="abs" id="pname">Dr. Martens 1460 Smooth · crne</div>
+  <div class="abs big" id="t1">Iste čizme.</div>
+  <div class="abs big" id="t2"><span>70 € razlike.</span></div>
+  <div class="abs" id="lbl">Cijene u trgovinama:</div>
+  <div class="abs shop" id="s1"><span class="n">Trgovina 1</span><span class="p">219,90 €</span></div>
+  <div class="abs shop" id="s2"><span class="n">Trgovina 2</span><span class="p">170,05 €</span></div>
+  <div class="abs shop" id="s3"><span class="badge" id="badge">Najbolja cijena</span><span class="n">Trgovina 3</span><span class="p">150,00 €</span></div>
+  <div class="abs" id="save">Ušteda<b id="savev">0,00 €</b></div>
+  <div class="abs" id="dark"></div>
+  <div class="abs" id="q">Upiši proizvod.<br><span style="color:#34d399">Vidi sve cijene.</span></div>
+  <div class="abs" id="search"><svg viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span><span id="typed"></span><span id="cur"></span></span></div>
+  <div class="abs" id="res"><img src="cizme-dr-martens.jpg" alt=""><div><div class="t">Dr. Martens 1460 Smooth<br>crne kožne čizme</div><div class="m"><b>9 trgovina</b> · usporedi cijene</div></div></div>
+  <div class="abs" id="end"></div>
+  <img class="abs" id="elogo" src="logo-dark.svg" alt="">
+  <div class="abs" id="etxt">Pronađi<br>najbolju cijenu.</div>
+  <div class="abs" id="ebtn">eshopper.hr</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3);
+const eb=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+function st(id,o){const e=$(id);for(const k in o)e.style[k]=o[k];}
+function seek(t){
+  // glow drift
+  st('glow',{transform:`translate(${Math.sin(t*.4)*80}px,${Math.cos(t*.3)*60}px)`});
+  // ---- Scene 1 (0-3)
+  const a=eb(p(t,0,.7));
+  let sc=.7+.3*a, ty=0, op=p(t,0,.3);
+  // shrink to top for scene 2 (3.0-3.6)
+  const m=eio(p(t,3,3.6));
+  sc=sc*(1-m)+.42*m; ty=-40*m;
+  st('prod',{opacity:op,transform:`translateY(${ty}px) scale(${sc})`});
+  st('pname',{opacity:p(t,.5,.9)*(1-p(t,2.9,3.2)),transform:`translateY(${(1-eo(p(t,.5,.9)))*30}px)`});
+  const t1=eo(p(t,.6,1.0)), t2=eb(p(t,1.2,1.6)), out=p(t,2.8,3.1);
+  st('t1',{opacity:t1*(1-out),transform:`translateY(${(1-t1)*60-out*40}px)`});
+  st('t2',{opacity:p(t,1.2,1.4)*(1-out),transform:`scale(${.6+.4*t2}) translateY(${-out*40}px)`});
+  // ---- Scene 2 (3.4-8.5)
+  const sOut=p(t,8.3,8.6);
+  st('lbl',{opacity:p(t,3.4,3.8)*(1-sOut),transform:`translateY(${(1-eo(p(t,3.4,3.8)))*30}px)`});
+  [['s1',3.7],['s2',4.0],['s3',4.3]].forEach(([id,s])=>{
+    const k=eo(p(t,s,s+.45));
+    st(id,{opacity:p(t,s,s+.2)*(1-sOut),transform:`translateX(${(1-k)*700}px)`});
+  });
+  // highest price: red + shake 5.0-5.7
+  const r=p(t,5.0,5.2)*(1-p(t,6.0,6.4)), sh=t>5.0&&t<5.7?Math.sin(t*70)*10*(1-p(t,5.0,5.7)):0;
+  $('s1').style.background=`rgba(${Math.round(255*(1-r)+239*r)},${Math.round(255*(1-r)+68*r)},${Math.round(255*(1-r)+68*r)},${.16+.84*r*(1-p(t,6.0,6.4)*.0)})`;
+  $('s1').style.transform+=` translateX(${sh}px)`;
+  // dim others, highlight best 6.0
+  const h=eo(p(t,6.0,6.4));
+  $('s1').style.opacity=String(parseFloat($('s1').style.opacity)*(1-.55*h));
+  $('s2').style.opacity=String(parseFloat($('s2').style.opacity)*(1-.55*h));
+  const s3=$('s3');
+  s3.style.background=`rgba(255,255,255,${.16+.84*h})`;
+  s3.style.color=h>.5?'#059669':'#fff';
+  s3.querySelector('.n').style.color=h>.5?'#334155':'#fff';
+  s3.style.transform+=` scale(${1+.06*eb(p(t,6.0,6.5))})`;
+  s3.style.boxShadow=`0 ${24*h}px ${50*h}px rgba(0,0,0,${.25*h})`;
+  const b=eb(p(t,6.3,6.7));
+  st('badge',{opacity:p(t,6.3,6.45),transform:`scale(${b})`});
+  // savings counter 6.6-7.8
+  const sv=p(t,6.6,7.6);
+  st('save',{opacity:p(t,6.6,6.8)*(1-sOut),transform:`translateY(${(1-eo(p(t,6.6,6.9)))*40}px)`});
+  $('savev').textContent=(69.90*eo(sv)).toFixed(2).replace('.',',')+' €';
+  $('prod').style.opacity=String(parseFloat($('prod').style.opacity)*(1-sOut));
+  // ---- Scene 3 (8.5-12.2): dark
+  const d=eio(p(t,8.4,8.9)), dOut=p(t,12.0,12.3);
+  st('dark',{transform:`translateY(${(1-d)*1920}px)`});
+  st('q',{opacity:p(t,8.8,9.2)*(1-dOut),transform:`translateY(${(1-eo(p(t,8.8,9.2)))*40}px)`});
+  st('search',{opacity:p(t,9.0,9.3)*(1-dOut),transform:`scale(${.9+.1*eb(p(t,9.0,9.4))})`});
+  const txt='dr martens 1460', n=Math.floor(txt.length*p(t,9.4,10.6));
+  $('typed').textContent=txt.slice(0,n);
+  $('cur').style.opacity=(Math.floor(t*3)%2===0||t<10.7)?1:0;
+  const rr=eo(p(t,10.8,11.3));
+  st('res',{opacity:p(t,10.8,11.0)*(1-dOut),transform:`translateY(${(1-rr)*80}px)`});
+  // ---- Scene 4 (12.2-15): end card
+  const e=eio(p(t,12.0,12.5));
+  st('end',{transform:`scale(${e})`,borderRadius:`${(1-e)*400}px`,opacity:p(t,12.0,12.1)});
+  st('elogo',{opacity:p(t,12.4,12.7),transform:`translateY(${(1-eo(p(t,12.4,12.8)))*40}px)`});
+  st('etxt',{opacity:p(t,12.7,13.0),transform:`translateY(${(1-eo(p(t,12.7,13.1)))*40}px)`});
+  const pulse=t>13.6?1+.04*Math.sin((t-13.6)*6):eb(p(t,13.0,13.5));
+  st('ebtn',{opacity:p(t,13.0,13.2),transform:`scale(${pulse})`});
+}
+window.seek=seek;seek(0);
+</script></body></html>

@@ -45,3 +45,12 @@ Learn more (Saznaj više)
 - Landing: https://eshopper.hr/proizvod/g8411061041673/carolina-herrera-good-girl-parfemovana-voda-za-zene-30-ml
 - Primary text: Isti parfem, 28 € razlike – ovisno o tome gdje ga kupiš. Prije nego kupiš poklon, usporedi cijene na eShopperu.
 - Headline: Usporedi cijene parfema
+
+## Varijanta: čizme Dr. Martens 1460 (cijene 7.12.2026)
+- oglasi/meta/eshopper-cizme-feed-1080x1350.png (Feed)
+- oglasi/meta/eshopper-cizme-story-1080x1920.png (Stories/Reels)
+- video/eshopper-reel-cizme-15s-1080x1920.mp4
+- Landing: https://eshopper.hr/proizvod/g800090796377/dr-doc-martens-1460-smooth-boots-stiefel-leder-schwarz-11822006
+- Cijene: Spartoo 150,00 (3.12.), About You 170,05 (5.12.), Answear 219,90 (6.12.). Na eShopperu je najniža Brandstyle24 DE 139,95 (osvježeno 29.11.) – nije korištena.
+- Primary text: Iste čizme, 70 € razlike – ovisno o tome gdje ih kupiš. Prije kupnje usporedi cijene na eShopperu.
+- Headline: Usporedi cijene čizama
