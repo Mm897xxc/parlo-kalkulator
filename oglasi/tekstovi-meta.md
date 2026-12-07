@@ -37,3 +37,11 @@ Learn more (Saznaj više)
 - Landing: https://eshopper.hr/proizvod/g8808563535630/hankook-winter-i-cept-rs3-205-55-r16-94h-xl-zimska-guma
 - Primary text: Iste zimske gume, do 19 € razlike po komadu – za komplet od četiri to je preko 75 €. Prije kupnje usporedi cijene na eShopperu.
 - Headline: Usporedi cijene zimskih guma
+
+## Varijanta: parfem (cijene 7.12.2026, samo cijene osvježene od 1.12.)
+- oglasi/meta/eshopper-parfem-feed-1080x1350.png (Feed)
+- oglasi/meta/eshopper-parfem-story-1080x1920.png (Stories/Reels)
+- video/eshopper-reel-parfem-15s-1080x1920.mp4
+- Landing: https://eshopper.hr/proizvod/g8411061041673/carolina-herrera-good-girl-parfemovana-voda-za-zene-30-ml
+- Primary text: Isti parfem, 28 € razlike – ovisno o tome gdje ga kupiš. Prije nego kupiš poklon, usporedi cijene na eShopperu.
+- Headline: Usporedi cijene parfema
