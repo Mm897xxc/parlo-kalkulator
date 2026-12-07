@@ -15,6 +15,6 @@ Za novi proizvod promijeniti u reel.html:
 3. cijene Trgovina 1/2/3 (najskuplja / srednja / najjeftinija), iznos uštede (54.24 u seek), broj trgovina u #res
 Cijene uzeti s getparlo API-ja (api.getparlo.io/catalog/products/{id}) na dan izrade.
 
-Varijante: reel.html (Redmi Buds), reel-guma.html (Hankook RS3, komplet od 4, cijene 7.12.2026), reel-parfem.html (Carolina Herrera Good Girl EDP 30 ml, cijene 7.12.2026), reel-cizme.html (Dr. Martens 1460 Smooth, cijene 7.12.2026).
+Varijante: reel.html (Redmi Buds), reel-guma.html (Hankook RS3, komplet od 4, cijene 7.12.2026), reel-parfem.html (Carolina Herrera Good Girl EDP 30 ml, cijene 7.12.2026), reel-cizme.html (Dr. Martens 1460 Smooth, cijene 7.12.2026), reel-laptop.html (Acer Aspire Go 15, cijene 7.12.2026).
 
 Render: Playwright, 30 fps, 450 kadrova (seek(i/30)) → ffmpeg -framerate 30 -c:v libx264 -pix_fmt yuv420p -crf 18 -movflags +faststart. Bez zvuka; glazba se dodaje u Meta Ads Manageru.

@@ -54,3 +54,12 @@ Learn more (Saznaj više)
 - Cijene: Spartoo 150,00 (3.12.), About You 170,05 (5.12.), Answear 219,90 (6.12.). Na eShopperu je najniža Brandstyle24 DE 139,95 (osvježeno 29.11.) – nije korištena.
 - Primary text: Iste čizme, 70 € razlike – ovisno o tome gdje ih kupiš. Prije kupnje usporedi cijene na eShopperu.
 - Headline: Usporedi cijene čizama
+
+## Varijanta: laptop Acer Aspire Go 15 R5/16GB/1TB (cijene 7.12.2026)
+- oglasi/meta/eshopper-laptop-feed-1080x1350.png (Feed)
+- oglasi/meta/eshopper-laptop-story-1080x1920.png (Stories/Reels)
+- video/eshopper-reel-laptop-15s-1080x1920.mp4
+- Landing: https://eshopper.hr/proizvod/g4711474732934/acer-aspire-go-15-r5-7430u-16gb-1tb-15-6-fhd-dos
+- Cijene: Mikronis 606,10 (6.12.), moj-toner 649,00 (7.12.), iqcentar 734,90 (2.12.). Na eShopperu najniža links.hr 599,99 (osvježeno 29.11.) – nije korištena.
+- Primary text: Isti laptop, 129 € razlike – ovisno o tome gdje ga kupiš. Prije kupnje usporedi cijene u 13 trgovina na eShopperu.
+- Headline: Usporedi cijene laptopa
