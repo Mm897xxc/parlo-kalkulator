@@ -5,17 +5,23 @@
 - Budžet: 10 €/dan, Bidding: Maximize conversions
 - Mreže: samo Google Search (Search partners OFF, Display OFF)
 - Lokacija: Hrvatska, „Presence: people in or regularly in“; jezik: hrvatski + engleski
-- Landing: https://eshopper.hr
+- Landing: stranice proizvoda (/proizvod/...) preko AI Max
+- Prvih 7 dana ne dirati; zatim Cost/conv. usporediti sa zaradom po kliku i po potrebi target CPA
 
-## Ključne riječi (phrase match, s navodnicima)
-"usporedba cijena"
-"usporedi cijene"
-"najbolja cijena"
-"najjeftinije online"
-"gdje kupiti najjeftinije"
-"gdje je najjeftinije"
-"cijene u web trgovinama"
-"online cijene usporedba"
+## AI Max (upiti „proizvod + cijena“)
+- AI Max: ON – search term matching ON, text customization ON, final URL expansion ON
+- URL inclusions: URL sadrži `/proizvod/`; URL exclusions: `/go/`
+- Final URL oglasa: https://eshopper.hr (Google ga zamjenjuje stranicom proizvoda)
+
+## Ključne riječi (broad match, bez navodnika – samo smjer za AI Max)
+slušalice cijena
+mobitel cijena
+laptop cijena
+televizor cijena
+zimske gume cijena
+parfem cijena
+tenisice cijena
+usisavač cijena
 
 ## Negativne ključne riječi
 posao, oglasi, rabljeno, polovno, njuskalo, besplatno preuzimanje, jeftinije.hr, nabava.net
